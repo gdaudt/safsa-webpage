@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #F4E8D5;
+  --color-cream-light: #FDF6EE;
+  --color-cream-dark: #EDD9BC;
+  --color-gold: #B08550;
+  --color-gold-light: #C9A06A;
+  --color-gold-dark: #8C6535;
+  --color-sage: #6B8049;
+  --color-sage-light: #8EA065;
+  --color-sage-dark: #4E5E34;
+  --color-brown: #2C1810;
+  --color-brown-light: #5C3D2A;
+  --color-tan: #C0A070;
+
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-body: "Lato", "Helvetica Neue", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background-color: var(--color-cream-light);
+    color: var(--color-brown);
+    font-family: var(--font-body);
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+}

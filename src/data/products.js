@@ -1,0 +1,90 @@
+export const categories = [
+  { id: 1, name: "Rings", icon: "💍", description: "Engagement, wedding & fashion rings" },
+  { id: 2, name: "Necklaces", icon: "📿", description: "Pendants, chains & statement pieces" },
+  { id: 3, name: "Earrings", icon: "✨", description: "Studs, hoops & drop earrings" },
+  { id: 4, name: "Bracelets", icon: "⌚", description: "Bangles, cuffs & charm bracelets" },
+];
+
+export const featuredProducts = [
+  {
+    id: 1,
+    name: "Golden Leaf Ring",
+    category: "Rings",
+    price: 189.00,
+    originalPrice: 230.00,
+    badge: "Sale",
+    description: "18k gold plated ring with delicate leaf motif",
+    colors: ["Gold", "Rose Gold"],
+  },
+  {
+    id: 2,
+    name: "Pearl Cascade Necklace",
+    category: "Necklaces",
+    price: 245.00,
+    originalPrice: null,
+    badge: "New",
+    description: "Freshwater pearl drop necklace on sterling silver chain",
+    colors: ["Silver", "Gold"],
+  },
+  {
+    id: 3,
+    name: "Olive Branch Earrings",
+    category: "Earrings",
+    price: 120.00,
+    originalPrice: null,
+    badge: null,
+    description: "Hand-crafted gold studs inspired by nature",
+    colors: ["Gold"],
+  },
+  {
+    id: 4,
+    name: "Twisted Vine Bracelet",
+    category: "Bracelets",
+    price: 165.00,
+    originalPrice: 195.00,
+    badge: "Sale",
+    description: "Elegant woven gold bangle with pearl accents",
+    colors: ["Gold", "Silver"],
+  },
+  {
+    id: 5,
+    name: "Solitaire Diamond Ring",
+    category: "Rings",
+    price: 890.00,
+    originalPrice: null,
+    badge: "Bestseller",
+    description: "Classic round-cut diamond in 18k white gold setting",
+    colors: ["White Gold"],
+  },
+  {
+    id: 6,
+    name: "Emerald Teardrop Pendant",
+    category: "Necklaces",
+    price: 310.00,
+    originalPrice: null,
+    badge: "New",
+    description: "Lab-grown emerald set in brushed gold bezel",
+    colors: ["Gold"],
+  },
+];
+
+export const testimonials = [
+  {
+    id: 1,
+    name: "Mariana S.",
+    text: "The Golden Leaf Ring I ordered for my anniversary exceeded all expectations. The craftsmanship is extraordinary and the packaging felt so luxurious.",
+    rating: 5,
+  },
+  {
+    id: 2,
+    name: "Carolina L.",
+    text: "I've been buying jewelry for years and SAFSA truly stands apart. Every piece tells a story. Shipping was fast and the customer service impeccable.",
+    rating: 5,
+  },
+  {
+    id: 3,
+    name: "Fernanda O.",
+    text: "Bought the Pearl Cascade Necklace as a gift for my mom and she cried happy tears. Absolutely stunning. Will be back for more!",
+    rating: 5,
+  },
+];
