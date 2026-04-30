@@ -1,6 +1,9 @@
 import { useState } from "react";
 import { ShoppingBag, Heart } from "lucide-react";
+import { useNavigate } from "react-router-dom";
 import { featuredProducts } from "../data/products";
+import { useCart } from "../context/CartContext";
+import { useWishlist } from "../context/WishlistContext";
 
 const BADGE_COLORS = {
   Sale: "bg-[#8C6535] text-white",
@@ -8,17 +11,32 @@ const BADGE_COLORS = {
   Bestseller: "bg-[#B08550] text-white",
 };
 
-function ProductCard({ product }) {
-  const [liked, setLiked] = useState(false);
+function ProductCard({ product, onOpenCart }) {
+  const navigate = useNavigate();
+  const { addToCart } = useCart();
+  const { toggle, isWishlisted } = useWishlist();
   const [added, setAdded] = useState(false);
 
-  function handleAdd() {
+  function handleAdd(e) {
+    e.stopPropagation();
+    addToCart(product, 1, product.colors[0], product.sizes?.[0] === "One Size" ? "One Size" : null);
     setAdded(true);
     setTimeout(() => setAdded(false), 1500);
+    if (onOpenCart) onOpenCart();
   }
 
+  function handleWishlist(e) {
+    e.stopPropagation();
+    toggle(product.id);
+  }
+
+  const wishlisted = isWishlisted(product.id);
+
   return (
-    <div className="group relative flex flex-col bg-white rounded-2xl overflow-hidden border border-[#EDD9BC] hover:border-[#B08550] hover:shadow-xl transition-all duration-300">
+    <div
+      onClick={() => navigate(`/products/${product.id}`)}
+      className="group relative flex flex-col bg-white rounded-2xl overflow-hidden border border-[#EDD9BC] hover:border-[#B08550] hover:shadow-xl transition-all duration-300 cursor-pointer"
+    >
       {/* Image placeholder */}
       <div className="relative w-full aspect-square bg-gradient-to-br from-[#F4E8D5] to-[#EDD9BC] flex items-center justify-center overflow-hidden">
         <span className="text-7xl select-none group-hover:scale-110 transition-transform duration-500">
@@ -39,13 +57,13 @@ function ProductCard({ product }) {
 
         {/* Wishlist button */}
         <button
-          onClick={() => setLiked(!liked)}
+          onClick={handleWishlist}
           aria-label="Add to wishlist"
           className="absolute top-3 right-3 p-2 rounded-full bg-white/80 backdrop-blur hover:bg-white transition-colors duration-200 shadow-sm"
         >
           <Heart
             size={16}
-            className={liked ? "fill-[#B08550] text-[#B08550]" : "text-[#C0A070]"}
+            className={wishlisted ? "fill-[#B08550] text-[#B08550]" : "text-[#C0A070]"}
           />
         </button>
       </div>
@@ -106,7 +124,7 @@ function ProductCard({ product }) {
   );
 }
 
-export default function FeaturedProducts() {
+export default function FeaturedProducts({ onOpenCart }) {
   const [filter, setFilter] = useState("All");
   const categories = ["All", "Rings", "Necklaces", "Earrings", "Bracelets"];
 
@@ -148,7 +166,7 @@ export default function FeaturedProducts() {
         {/* Products grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {visible.map((product) => (
-            <ProductCard key={product.id} product={product} />
+            <ProductCard key={product.id} product={product} onOpenCart={onOpenCart} />
           ))}
         </div>
 

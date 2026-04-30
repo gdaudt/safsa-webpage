@@ -14,7 +14,18 @@ export const featuredProducts = [
     originalPrice: 230.00,
     badge: "Sale",
     description: "18k gold plated ring with delicate leaf motif",
+    longDescription:
+      "Inspired by the quiet beauty of an autumn forest, the Golden Leaf Ring is a wearable poem. Each ring is individually hand-finished by our master jewellers in 18k gold plate over a sterling silver band. The delicate leaf motif is formed using a lost-wax casting technique that preserves every fine vein and natural curve. Perfect as a standalone statement or stacked with other bands.",
+    material: "18k Gold Plated Sterling Silver",
+    weight: "3.2 g",
     colors: ["Gold", "Rose Gold"],
+    sizes: ["5", "6", "7", "8", "9"],
+    stock: 12,
+    reviews: [
+      { id: 1, name: "Isabela M.", rating: 5, date: "2026-03-10", text: "Absolutely gorgeous — the leaf detail is even more delicate in person. I get compliments every single day!" },
+      { id: 2, name: "Priya K.", rating: 4, date: "2026-02-22", text: "Beautiful quality for the price. Fits true to size and hasn't tarnished after a month of daily wear." },
+      { id: 3, name: "Sophie L.", rating: 5, date: "2026-01-15", text: "Bought as a birthday gift. The packaging alone made it feel like a luxury boutique experience." },
+    ],
   },
   {
     id: 2,
@@ -24,7 +35,18 @@ export const featuredProducts = [
     originalPrice: null,
     badge: "New",
     description: "Freshwater pearl drop necklace on sterling silver chain",
+    longDescription:
+      "The Pearl Cascade Necklace layers three hand-selected freshwater pearls of graduated sizes on a fine sterling silver trace chain. Each pearl is chosen for its near-round shape and soft, satiny lustre. The result is a necklace that moves beautifully, catching the light with every step. Available on a gold-vermeil or sterling silver chain, this piece transitions effortlessly from boardroom to dinner.",
+    material: "Freshwater Pearls & Sterling Silver",
+    weight: "5.1 g",
     colors: ["Silver", "Gold"],
+    sizes: ["16\"", "18\"", "20\""],
+    stock: 8,
+    reviews: [
+      { id: 1, name: "Fernanda O.", rating: 5, date: "2026-03-28", text: "Bought this for my mom and she cried happy tears. Absolutely stunning quality." },
+      { id: 2, name: "Anya R.", rating: 5, date: "2026-03-01", text: "The pearls have such a beautiful warm lustre. Chain is delicate but strong. Love it." },
+      { id: 3, name: "Mei L.", rating: 4, date: "2026-02-14", text: "Elegant and timeless. Shipping was incredibly fast too." },
+    ],
   },
   {
     id: 3,
@@ -34,7 +56,17 @@ export const featuredProducts = [
     originalPrice: null,
     badge: null,
     description: "Hand-crafted gold studs inspired by nature",
+    longDescription:
+      "The Olive Branch Earrings are a celebration of peace and natural beauty. Cast in solid 18k gold-fill, the tiny sprigs capture every leaf and berry in high-fidelity detail. Fitted with hypoallergenic titanium posts and butterfly backs, they're safe for sensitive ears and comfortable for all-day wear. Their understated elegance makes them a perfect everyday companion or thoughtful gift.",
+    material: "18k Gold-Fill, Titanium Posts",
+    weight: "1.4 g per pair",
     colors: ["Gold"],
+    sizes: ["One Size"],
+    stock: 20,
+    reviews: [
+      { id: 1, name: "Carmen V.", rating: 5, date: "2026-04-02", text: "I have sensitive ears and these are the first earrings I've worn all day without irritation. So pretty too!" },
+      { id: 2, name: "Diana W.", rating: 5, date: "2026-03-18", text: "Tiny but incredibly detailed. Perfect for everyday wear. I already bought a second pair as a gift." },
+    ],
   },
   {
     id: 4,
@@ -44,7 +76,18 @@ export const featuredProducts = [
     originalPrice: 195.00,
     badge: "Sale",
     description: "Elegant woven gold bangle with pearl accents",
+    longDescription:
+      "The Twisted Vine Bracelet winds two strands of hand-hammered gold together in an organic, flowing braid. Set at intervals along the bangle are three small freshwater pearls, each secured in a bezel setting that keeps them flush and safe. The open-ended cuff design means it adjusts to most wrist sizes, and the textured gold surface catches light in a way that smooth bangles simply cannot.",
+    material: "18k Gold-Fill, Freshwater Pearls",
+    weight: "8.6 g",
     colors: ["Gold", "Silver"],
+    sizes: ["S/M", "M/L"],
+    stock: 6,
+    reviews: [
+      { id: 1, name: "Lara B.", rating: 5, date: "2026-04-10", text: "This bracelet is so well made. The twisted design is unique and the pearls add a lovely feminine touch." },
+      { id: 2, name: "Nadia S.", rating: 4, date: "2026-03-25", text: "Beautiful piece. Fits comfortably, though I wish there was a smaller size option." },
+      { id: 3, name: "Hana T.", rating: 5, date: "2026-02-28", text: "I got the silver version and it's absolutely perfect. The sale price is a steal." },
+    ],
   },
   {
     id: 5,
@@ -54,7 +97,19 @@ export const featuredProducts = [
     originalPrice: null,
     badge: "Bestseller",
     description: "Classic round-cut diamond in 18k white gold setting",
+    longDescription:
+      "Our best-selling Solitaire Diamond Ring is the definitive expression of timeless love. At its centre sits a 0.30ct round-brilliant cut diamond, VS2 clarity, F colour, set in a four-claw 18k white gold Tiffany-style mount. The slim, polished band tapers gracefully to the crown, maximising light return and giving the stone an appearance far beyond its carat weight. Comes with a GIA grading report.",
+    material: "18k White Gold, 0.30ct Diamond (VS2, F)",
+    weight: "2.9 g",
     colors: ["White Gold"],
+    sizes: ["5", "5.5", "6", "6.5", "7", "7.5", "8"],
+    stock: 4,
+    reviews: [
+      { id: 1, name: "Mariana S.", rating: 5, date: "2026-04-15", text: "My fiancé proposed with this ring and I said yes instantly. It's perfect in every way." },
+      { id: 2, name: "Julia P.", rating: 5, date: "2026-03-05", text: "The diamond catches light like nothing I've ever seen at this price point. Exceptional." },
+      { id: 3, name: "Rebecca A.", rating: 5, date: "2026-02-10", text: "Came with a GIA certificate as promised. The craftsmanship is impeccable. Worth every penny." },
+      { id: 4, name: "Grace N.", rating: 4, date: "2026-01-30", text: "Stunning ring. Delivery took a little longer than expected but the result was absolutely worth the wait." },
+    ],
   },
   {
     id: 6,
@@ -64,7 +119,18 @@ export const featuredProducts = [
     originalPrice: null,
     badge: "New",
     description: "Lab-grown emerald set in brushed gold bezel",
+    longDescription:
+      "The Emerald Teardrop Pendant is a bold yet refined statement piece. The centrepiece is a 1.2ct lab-grown Colombian-type emerald, displaying a rich, vivid green with excellent transparency. It is held in a hand-brushed 18k gold bezel that softens the stone's teardrop silhouette. Suspended on an adjustable 16–18\" gold-fill chain, this pendant sits perfectly at the décolletage.",
+    material: "Lab-Grown Emerald (1.2ct), 18k Gold-Fill",
+    weight: "4.3 g",
     colors: ["Gold"],
+    sizes: ["16\"", "18\""],
+    stock: 10,
+    reviews: [
+      { id: 1, name: "Carolina L.", rating: 5, date: "2026-04-20", text: "The green is absolutely electric. I wore it to a gala and received so many compliments." },
+      { id: 2, name: "Yasmine H.", rating: 5, date: "2026-04-08", text: "I love that it's a lab-grown stone — same beauty, more ethical. The setting is flawless." },
+      { id: 3, name: "Tina C.", rating: 4, date: "2026-03-15", text: "Beautiful pendant. The chain is a tiny bit thinner than I expected but the stone is gorgeous." },
+    ],
   },
 ];
 
