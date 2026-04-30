@@ -1,9 +1,13 @@
 import { useState } from "react";
 import { ShoppingBag, Menu, X, Search } from "lucide-react";
+import { useNavigate } from "react-router-dom";
+import { useCart } from "../context/CartContext";
 
-export default function Navbar({ cartCount = 0 }) {
+export default function Navbar({ onOpenCart }) {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
+  const { cartCount } = useCart();
+  const navigate = useNavigate();
 
   const links = ["Collections", "New Arrivals", "Sale", "About", "Contact"];
 
@@ -12,9 +16,9 @@ export default function Navbar({ cartCount = 0 }) {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16 md:h-20">
           {/* Logo */}
-          <a href="#hero" className="flex items-center gap-2 group">
+          <button onClick={() => navigate("/")} className="flex items-center gap-2 group">
             <img src="/brand.png" alt="SAFSA Jewellery" className="h-10 md:h-14 object-contain" />
-          </a>
+          </button>
 
           {/* Desktop nav */}
           <nav className="hidden md:flex items-center gap-8">
@@ -53,6 +57,7 @@ export default function Navbar({ cartCount = 0 }) {
             )}
 
             <button
+              onClick={onOpenCart}
               aria-label="Cart"
               className="relative p-2 rounded-full text-[#5C3D2A] hover:text-[#B08550] hover:bg-[#EDD9BC]/50 transition-colors duration-200"
             >
